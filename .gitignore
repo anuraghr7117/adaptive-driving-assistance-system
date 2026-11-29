@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# Machine Learning Models
+*.pt
+*.onnx
+
+# Datasets and recordings
+datasets/
+data/raw/
+recordings/
+videos/
+
+# Logs
+logs/
+*.log
+
+# Environment variables and secrets
+.env
